@@ -1,0 +1,17 @@
+A. tahapan awal (dasar untuk memudahkan)
+   1.html
+   2.css
+   3.javascript
+   4.git & GitHub
+   5.dasar UI/UX : memahami desain yang
+     nyaman dipakai pengguna
+B. tahapan penting (pengembangan dari dasar dasar yang telah dipelajari)
+   1.front end
+   2.back end
+   3.penggabungan antara keduanya ( front end & back end)
+   4.tools pengembangan 
+   5.database
+   6.debugging & testing
+   7.sistem keamanan
+C. profesionalitas
+   ==> soft skill ( mencari solusi dan memecahkan sebuah masalah)
